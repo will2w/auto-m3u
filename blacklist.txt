@@ -76,6 +76,7 @@ http://101.66.194.46:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.194.79:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.194.79:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.194.79:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0
+http://101.66.194.79:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.194.79:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.194.88:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.194.88:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0
@@ -128,9 +129,15 @@ http://101.66.195.232:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=
 http://101.66.195.232:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.195.243:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.195.243:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=0&authid=0
+http://101.66.195.24:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0
+http://101.66.195.24:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
+http://101.66.195.24:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0
+http://101.66.195.24:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.195.24:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.195.24:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0
+http://101.66.195.24:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.195.24:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0
+http://101.66.195.24:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.195.24:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.195.33:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.195.33:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0
@@ -188,6 +195,7 @@ http://101.66.195.94:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.195.94:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.195.94:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.195.94:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0
+http://101.66.198.117:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.198.117:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.198.121:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.198.121:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0
@@ -331,6 +339,7 @@ http://101.66.199.13:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.199.13:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.199.13:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.199.175:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0
+http://101.66.199.175:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.199.175:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.199.175:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.199.175:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0
@@ -387,6 +396,7 @@ http://101.66.199.65:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.199.65:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=0&authid=0$LR•IPV4『线路19』
 http://101.66.199.65:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0$LR•IPV4『线路21』
 http://101.66.199.65:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0$LR•IPV4『线路29』
+http://101.66.199.74:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.199.74:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.199.74:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0
 http://101.66.199.74:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
@@ -12211,6 +12221,7 @@ http://173.208.234.146/live/ttvzh.m3u8
 http://174.127.67.246/live330/playlist.m3u8
 http://175.155.106.72:89/live1/live1.m3u8?zsicd 72.会东新闻
 http://175.155.106.72:89/live1/live1.m3u8?zsicd;http://rmlive.lzxrmtzx.com/live1/live1.m3u8?zsicd
+http://175.178.86.156:8001/hls/EjS3mAHmjLkHp_QRbjPFmrHrjM3zm2rsa/playlist.m3u8
 http://182.114.49.44:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 http://182.114.49.44:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
 http://182.114.49.44:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -12654,6 +12665,18 @@ http://222.81.52.40:9898/out_1/index.m3u8
 http://222.81.52.40:9898/out_2/index.m3u8
 http://222.81.61.37:9898/out_1/index.m3u8
 http://222.81.61.37:9898/out_2/index.m3u8
+http://222.89.19.13:808/hls/17/index.m3u8
+http://222.89.19.13:808/hls/18/index.m3u8
+http://222.89.19.13:808/hls/24/index.m3u8
+http://222.89.19.13:808/hls/3/index.m3u8
+http://222.89.19.13:808/hls/36/index.m3u8
+http://222.89.19.13:808/hls/4/index.m3u8
+http://222.89.19.13:808/hls/42/index.m3u8
+http://222.89.19.13:808/hls/50/index.m3u8
+http://222.89.19.13:808/hls/51/index.m3u8
+http://222.89.19.13:808/hls/57/index.m3u8
+http://222.89.19.13:808/hls/6/index.m3u8
+http://222.89.19.13:808/hls/63/index.m3u8
 http://222.90.21.30:9901/hls/66/index.m3u8#http://gxlive.snrtv.com/nlws-SD.m3u8
 http://223.105.252.60/PLTV/4/224/3221228472/index.m3u8?servicetype=1
 http://223.110.241.149:6610/gitv/live1/G_JINYING/G_JINYING/1.m3u8
@@ -15479,6 +15502,11 @@ http://60.211.179.171/video/s10001-JNTV3/index.m3u8
 http://60.220.198.84:81/0.m3u8
 http://60.222.246.220:19433/hls1.m3u8
 http://60.223.224.176:8888/newlive/live/hls/54/live.m3u8
+http://60.223.94.153:9003/hls/21/index.m3u8
+http://60.223.94.153:9003/hls/23/index.m3u8
+http://60.223.94.153:9003/hls/31/index.m3u8
+http://60.223.94.153:9003/hls/32/index.m3u8
+http://60.223.94.153:9003/hls/4/index.m3u8
 http://60.29.124.66:6080/hls/62/index.m3u8
 http://60.30.52.41/live/bhtv1/playlist.m3u8
 http://60.30.52.41/live/bhtv2/playlist.m3u8
@@ -19754,6 +19782,7 @@ http://phonetx.qing.mgtv.com/nn_live/nn_x64/8.8&/HNGJMPP360.m3u8
 http://pili-live-hls.hebitv.com/hebi/hebi.m3u8
 http://pili-live-rtmp.143.i2863.com/i2863-143/live_143_397273.m3u8?zguizd
 http://pili-live-rtmp.212.i2863.com/i2863-212/live_212_336940.m3u8
+http://pili-live-rtmp.56.i2863.com/i2863-56/live_56_307317.m3u8?shandd
 http://pili-publish.yzxw.newaircloud.com/newaircloud-yzxw/yzxw_20190925090936.m3u8
 http://play-sh.quklive.com/live/1626327731714170.m3u8
 http://play-sh.quklive.com/live/1672366847646284.m3u8
@@ -21645,6 +21674,8 @@ https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
 https://txmov2.a.kwimgs.com/bs3/video-hls/5211790793651941963_hlsb.m3u8
 https://txmov2.a.kwimgs.com/bs3/video-hls/5219953535631090825_hlsb.m3u8
 https://ukzy.ukubf3.com/20220605/kssUhAeh/2000kb/hls/index.m3u8
+https://v4-e6b1c5baf4e240fe63adbf68dda23435.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=2102cf321f6e997ac06463e1dc22849f
+https://v4-e6b1c5baf4e240fe63adbf68dda23435.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=ce32845c9e729d647e73f4c3dd944c3c
 https://vdm6-hw.nbgdsygs.com/live/h6-2.flv
 https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
 https://video.yscxy.cn:8888/mctv1.m3u8
